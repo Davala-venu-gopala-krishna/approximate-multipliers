@@ -1,0 +1,1394 @@
+$date
+	Mon Jun 23 11:00:58 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_k_sweep_16bit $end
+$var wire 32 ! P [31:0] $end
+$var parameter 32 " MAX_K $end
+$var reg 16 # A [15:0] $end
+$var reg 16 $ B [15:0] $end
+$var reg 32 % abs_error [31:0] $end
+$var reg 32 & error [31:0] $end
+$var reg 32 ' exact [31:0] $end
+$scope module uut $end
+$var wire 16 ( A [15:0] $end
+$var wire 16 ) B [15:0] $end
+$var wire 32 * P [31:0] $end
+$var wire 256 + pp [255:0] $end
+$var parameter 32 , k $end
+$var reg 32 - P_reg [31:0] $end
+$var reg 32 . acc_total [31:0] $end
+$var reg 32 / approx_total [31:0] $end
+$var integer 32 0 m [31:0] $end
+$var integer 32 1 n [31:0] $end
+$var integer 32 2 t [31:0] $end
+$scope begin accurate_rows[0] $end
+$var parameter 2 3 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[1] $end
+$var parameter 2 4 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[2] $end
+$var parameter 3 5 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[3] $end
+$var parameter 3 6 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[4] $end
+$var parameter 4 7 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[5] $end
+$var parameter 4 8 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[6] $end
+$var parameter 4 9 i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[7] $end
+$var parameter 4 : i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[8] $end
+$var parameter 5 ; i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[9] $end
+$var parameter 5 < i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[10] $end
+$var parameter 5 = i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[11] $end
+$var parameter 5 > i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[12] $end
+$var parameter 5 ? i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[13] $end
+$var parameter 5 @ i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[14] $end
+$var parameter 5 A i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin accurate_rows[15] $end
+$var parameter 5 B i $end
+$scope begin genblk1 $end
+$upscope $end
+$upscope $end
+$scope begin approx_stage[0] $end
+$var parameter 2 C i $end
+$upscope $end
+$scope begin approx_stage[1] $end
+$var parameter 2 D i $end
+$upscope $end
+$scope begin approx_stage[2] $end
+$var parameter 3 E i $end
+$upscope $end
+$scope begin approx_stage[3] $end
+$var parameter 3 F i $end
+$upscope $end
+$scope begin approx_stage[4] $end
+$var parameter 4 G i $end
+$upscope $end
+$scope begin approx_stage[5] $end
+$var parameter 4 H i $end
+$upscope $end
+$scope begin approx_stage[6] $end
+$var parameter 4 I i $end
+$upscope $end
+$scope begin approx_stage[7] $end
+$var parameter 4 J i $end
+$upscope $end
+$scope begin approx_stage[8] $end
+$var parameter 5 K i $end
+$upscope $end
+$scope begin approx_stage[9] $end
+$var parameter 5 L i $end
+$upscope $end
+$scope begin approx_stage[10] $end
+$var parameter 5 M i $end
+$upscope $end
+$scope begin approx_stage[11] $end
+$var parameter 5 N i $end
+$upscope $end
+$scope begin approx_stage[12] $end
+$var parameter 5 O i $end
+$upscope $end
+$scope begin approx_stage[13] $end
+$var parameter 5 P i $end
+$upscope $end
+$scope begin approx_stage[14] $end
+$var parameter 5 Q i $end
+$upscope $end
+$scope begin approx_stage[15] $end
+$var parameter 5 R i $end
+$upscope $end
+$scope begin pp_gen[0] $end
+$var parameter 2 S i $end
+$scope begin pp_row[0] $end
+$var parameter 2 T j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 U j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 V j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 W j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 X j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 Y j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 Z j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 [ j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 \ j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 ] j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 ^ j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 _ j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 ` j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 a j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 b j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 c j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[1] $end
+$var parameter 2 d i $end
+$scope begin pp_row[0] $end
+$var parameter 2 e j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 f j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 g j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 h j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 i j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 j j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 k j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 l j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 m j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 n j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 o j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 p j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 q j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 r j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 s j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 t j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[2] $end
+$var parameter 3 u i $end
+$scope begin pp_row[0] $end
+$var parameter 2 v j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 w j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 x j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 y j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 z j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 { j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 | j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 } j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 ~ j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 !" j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 "" j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 #" j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 $" j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 %" j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 &" j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 '" j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[3] $end
+$var parameter 3 (" i $end
+$scope begin pp_row[0] $end
+$var parameter 2 )" j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 *" j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 +" j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 ," j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 -" j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 ." j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 /" j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 0" j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 1" j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 2" j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 3" j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 4" j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 5" j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 6" j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 7" j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 8" j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[4] $end
+$var parameter 4 9" i $end
+$scope begin pp_row[0] $end
+$var parameter 2 :" j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 ;" j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 <" j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 =" j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 >" j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 ?" j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 @" j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 A" j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 B" j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 C" j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 D" j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 E" j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 F" j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 G" j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 H" j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 I" j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[5] $end
+$var parameter 4 J" i $end
+$scope begin pp_row[0] $end
+$var parameter 2 K" j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 L" j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 M" j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 N" j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 O" j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 P" j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 Q" j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 R" j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 S" j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 T" j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 U" j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 V" j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 W" j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 X" j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 Y" j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 Z" j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[6] $end
+$var parameter 4 [" i $end
+$scope begin pp_row[0] $end
+$var parameter 2 \" j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 ]" j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 ^" j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 _" j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 `" j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 a" j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 b" j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 c" j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 d" j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 e" j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 f" j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 g" j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 h" j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 i" j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 j" j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 k" j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[7] $end
+$var parameter 4 l" i $end
+$scope begin pp_row[0] $end
+$var parameter 2 m" j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 n" j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 o" j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 p" j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 q" j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 r" j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 s" j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 t" j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 u" j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 v" j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 w" j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 x" j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 y" j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 z" j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 {" j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 |" j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[8] $end
+$var parameter 5 }" i $end
+$scope begin pp_row[0] $end
+$var parameter 2 ~" j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 !# j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 "# j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 ## j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 $# j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 %# j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 &# j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 '# j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 (# j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 )# j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 *# j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 +# j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 ,# j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 -# j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 .# j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 /# j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[9] $end
+$var parameter 5 0# i $end
+$scope begin pp_row[0] $end
+$var parameter 2 1# j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 2# j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 3# j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 4# j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 5# j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 6# j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 7# j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 8# j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 9# j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 :# j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 ;# j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 <# j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 =# j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 ># j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 ?# j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 @# j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[10] $end
+$var parameter 5 A# i $end
+$scope begin pp_row[0] $end
+$var parameter 2 B# j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 C# j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 D# j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 E# j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 F# j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 G# j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 H# j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 I# j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 J# j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 K# j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 L# j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 M# j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 N# j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 O# j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 P# j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 Q# j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[11] $end
+$var parameter 5 R# i $end
+$scope begin pp_row[0] $end
+$var parameter 2 S# j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 T# j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 U# j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 V# j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 W# j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 X# j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 Y# j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 Z# j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 [# j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 \# j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 ]# j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 ^# j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 _# j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 `# j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 a# j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 b# j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[12] $end
+$var parameter 5 c# i $end
+$scope begin pp_row[0] $end
+$var parameter 2 d# j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 e# j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 f# j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 g# j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 h# j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 i# j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 j# j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 k# j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 l# j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 m# j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 n# j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 o# j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 p# j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 q# j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 r# j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 s# j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[13] $end
+$var parameter 5 t# i $end
+$scope begin pp_row[0] $end
+$var parameter 2 u# j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 v# j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 w# j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 x# j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 y# j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 z# j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 {# j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 |# j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 }# j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 ~# j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 !$ j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 "$ j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 #$ j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 $$ j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 %$ j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 &$ j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[14] $end
+$var parameter 5 '$ i $end
+$scope begin pp_row[0] $end
+$var parameter 2 ($ j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 )$ j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 *$ j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 +$ j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 ,$ j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 -$ j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 .$ j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 /$ j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 0$ j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 1$ j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 2$ j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 3$ j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 4$ j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 5$ j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 6$ j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 7$ j $end
+$upscope $end
+$upscope $end
+$scope begin pp_gen[15] $end
+$var parameter 5 8$ i $end
+$scope begin pp_row[0] $end
+$var parameter 2 9$ j $end
+$upscope $end
+$scope begin pp_row[1] $end
+$var parameter 2 :$ j $end
+$upscope $end
+$scope begin pp_row[2] $end
+$var parameter 3 ;$ j $end
+$upscope $end
+$scope begin pp_row[3] $end
+$var parameter 3 <$ j $end
+$upscope $end
+$scope begin pp_row[4] $end
+$var parameter 4 =$ j $end
+$upscope $end
+$scope begin pp_row[5] $end
+$var parameter 4 >$ j $end
+$upscope $end
+$scope begin pp_row[6] $end
+$var parameter 4 ?$ j $end
+$upscope $end
+$scope begin pp_row[7] $end
+$var parameter 4 @$ j $end
+$upscope $end
+$scope begin pp_row[8] $end
+$var parameter 5 A$ j $end
+$upscope $end
+$scope begin pp_row[9] $end
+$var parameter 5 B$ j $end
+$upscope $end
+$scope begin pp_row[10] $end
+$var parameter 5 C$ j $end
+$upscope $end
+$scope begin pp_row[11] $end
+$var parameter 5 D$ j $end
+$upscope $end
+$scope begin pp_row[12] $end
+$var parameter 5 E$ j $end
+$upscope $end
+$scope begin pp_row[13] $end
+$var parameter 5 F$ j $end
+$upscope $end
+$scope begin pp_row[14] $end
+$var parameter 5 G$ j $end
+$upscope $end
+$scope begin pp_row[15] $end
+$var parameter 5 H$ j $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope task report $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1111 H$
+b1110 G$
+b1101 F$
+b1100 E$
+b1011 D$
+b1010 C$
+b1001 B$
+b1000 A$
+b111 @$
+b110 ?$
+b101 >$
+b100 =$
+b11 <$
+b10 ;$
+b1 :$
+b0 9$
+b1111 8$
+b1111 7$
+b1110 6$
+b1101 5$
+b1100 4$
+b1011 3$
+b1010 2$
+b1001 1$
+b1000 0$
+b111 /$
+b110 .$
+b101 -$
+b100 ,$
+b11 +$
+b10 *$
+b1 )$
+b0 ($
+b1110 '$
+b1111 &$
+b1110 %$
+b1101 $$
+b1100 #$
+b1011 "$
+b1010 !$
+b1001 ~#
+b1000 }#
+b111 |#
+b110 {#
+b101 z#
+b100 y#
+b11 x#
+b10 w#
+b1 v#
+b0 u#
+b1101 t#
+b1111 s#
+b1110 r#
+b1101 q#
+b1100 p#
+b1011 o#
+b1010 n#
+b1001 m#
+b1000 l#
+b111 k#
+b110 j#
+b101 i#
+b100 h#
+b11 g#
+b10 f#
+b1 e#
+b0 d#
+b1100 c#
+b1111 b#
+b1110 a#
+b1101 `#
+b1100 _#
+b1011 ^#
+b1010 ]#
+b1001 \#
+b1000 [#
+b111 Z#
+b110 Y#
+b101 X#
+b100 W#
+b11 V#
+b10 U#
+b1 T#
+b0 S#
+b1011 R#
+b1111 Q#
+b1110 P#
+b1101 O#
+b1100 N#
+b1011 M#
+b1010 L#
+b1001 K#
+b1000 J#
+b111 I#
+b110 H#
+b101 G#
+b100 F#
+b11 E#
+b10 D#
+b1 C#
+b0 B#
+b1010 A#
+b1111 @#
+b1110 ?#
+b1101 >#
+b1100 =#
+b1011 <#
+b1010 ;#
+b1001 :#
+b1000 9#
+b111 8#
+b110 7#
+b101 6#
+b100 5#
+b11 4#
+b10 3#
+b1 2#
+b0 1#
+b1001 0#
+b1111 /#
+b1110 .#
+b1101 -#
+b1100 ,#
+b1011 +#
+b1010 *#
+b1001 )#
+b1000 (#
+b111 '#
+b110 &#
+b101 %#
+b100 $#
+b11 ##
+b10 "#
+b1 !#
+b0 ~"
+b1000 }"
+b1111 |"
+b1110 {"
+b1101 z"
+b1100 y"
+b1011 x"
+b1010 w"
+b1001 v"
+b1000 u"
+b111 t"
+b110 s"
+b101 r"
+b100 q"
+b11 p"
+b10 o"
+b1 n"
+b0 m"
+b111 l"
+b1111 k"
+b1110 j"
+b1101 i"
+b1100 h"
+b1011 g"
+b1010 f"
+b1001 e"
+b1000 d"
+b111 c"
+b110 b"
+b101 a"
+b100 `"
+b11 _"
+b10 ^"
+b1 ]"
+b0 \"
+b110 ["
+b1111 Z"
+b1110 Y"
+b1101 X"
+b1100 W"
+b1011 V"
+b1010 U"
+b1001 T"
+b1000 S"
+b111 R"
+b110 Q"
+b101 P"
+b100 O"
+b11 N"
+b10 M"
+b1 L"
+b0 K"
+b101 J"
+b1111 I"
+b1110 H"
+b1101 G"
+b1100 F"
+b1011 E"
+b1010 D"
+b1001 C"
+b1000 B"
+b111 A"
+b110 @"
+b101 ?"
+b100 >"
+b11 ="
+b10 <"
+b1 ;"
+b0 :"
+b100 9"
+b1111 8"
+b1110 7"
+b1101 6"
+b1100 5"
+b1011 4"
+b1010 3"
+b1001 2"
+b1000 1"
+b111 0"
+b110 /"
+b101 ."
+b100 -"
+b11 ,"
+b10 +"
+b1 *"
+b0 )"
+b11 ("
+b1111 '"
+b1110 &"
+b1101 %"
+b1100 $"
+b1011 #"
+b1010 ""
+b1001 !"
+b1000 ~
+b111 }
+b110 |
+b101 {
+b100 z
+b11 y
+b10 x
+b1 w
+b0 v
+b10 u
+b1111 t
+b1110 s
+b1101 r
+b1100 q
+b1011 p
+b1010 o
+b1001 n
+b1000 m
+b111 l
+b110 k
+b101 j
+b100 i
+b11 h
+b10 g
+b1 f
+b0 e
+b1 d
+b1111 c
+b1110 b
+b1101 a
+b1100 `
+b1011 _
+b1010 ^
+b1001 ]
+b1000 \
+b111 [
+b110 Z
+b101 Y
+b100 X
+b11 W
+b10 V
+b1 U
+b0 T
+b0 S
+b1111 R
+b1110 Q
+b1101 P
+b1100 O
+b1011 N
+b1010 M
+b1001 L
+b1000 K
+b111 J
+b110 I
+b101 H
+b100 G
+b11 F
+b10 E
+b1 D
+b0 C
+b1111 B
+b1110 A
+b1101 @
+b1100 ?
+b1011 >
+b1010 =
+b1001 <
+b1000 ;
+b111 :
+b110 9
+b101 8
+b100 7
+b11 6
+b10 5
+b1 4
+b0 3
+b10000 ,
+b10000 "
+$end
+#0
+$dumpvars
+bx 2
+b0 1
+b10000 0
+b0 /
+b1 .
+b1 -
+b1 +
+b1 *
+b1 )
+b1 (
+bx '
+bx &
+bx %
+b1 $
+b1 #
+b1 !
+$end
+#10000
+b1011111101 !
+b1011111101 *
+b1011111101 -
+b10000 0
+b1011111101 .
+b110000000000000011000000000000001100000000000000110000000000000011000000000000001100000000000000110000000000000011 +
+b11 $
+b11 )
+b11111111 #
+b11111111 (
+b0 %
+b0 &
+b1 '
+#20000
+b11111111111111100000000000000001 !
+b11111111111111100000000000000001 *
+b11111111111111100000000000000001 -
+b10000 0
+b11111111111111100000000000000001 .
+b1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 +
+b1111111111111111 $
+b1111111111111111 )
+b1111111111111111 #
+b1111111111111111 (
+b1011111101 '
+#30000
+b111000111000110001110001110010 !
+b111000111000110001110001110010 *
+b111000111000110001110001110010 -
+b10000 0
+b111000111000110001110001110010 .
+b101010101010101000000000000000001010101010101010000000000000000010101010101010100000000000000000101010101010101000000000000000001010101010101010000000000000000010101010101010100000000000000000101010101010101000000000000000001010101010101010000000000000000 +
+b101010101010101 $
+b101010101010101 )
+b1010101010101010 #
+b1010101010101010 (
+b11111111111111100000000000000001 '
+#40000
+b110001001100000000001100000 !
+b110001001100000000001100000 *
+b110001001100000000001100000 -
+b10000 0
+b110001001100000000001100000 .
+b101011001111000000000000000000000000000000000000101011001111000000000000000000000000000000000000000000000000000010101100111100001010110011110000000000000000000010101100111100000000000000000000000000000000000 +
+b101011001111000 $
+b101011001111000 )
+b1001000110100 #
+b1001000110100 (
+b111000111000110001110001110010 '
+#50000
+b0 !
+b0 *
+b0 -
+b10000 0
+b0 .
+b0 +
+b11111111 $
+b11111111 )
+b0 #
+b0 (
+b110001001100000000001100000 '
+#60000
+b10000000000000000 !
+b10000000000000000 *
+b10000000000000000 -
+b10000000000000000 .
+b10000 0
+b10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 +
+b10 $
+b10 )
+b1000000000000000 #
+b1000000000000000 (
+b0 '
+#70000
+b1100010110001000110001 !
+b1100010110001000110001 *
+b1100010110001000110001 -
+b10000 0
+b1100010110001000110001 .
+b111000001110000011100000111000001110000011100000000000000000000000000000000000000000000000000000000000000000000000000000000000001110000011100000111000001110000011100000111 +
+b11100000111 $
+b11100000111 )
+b11100000111 #
+b11100000111 (
+b10000000000000000 '
+#80000
+b1100010110001000110001 '
